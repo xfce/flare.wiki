@@ -1,2 +1,3 @@
 Welcome to the flare wiki!
-测试，第一页
+3D PCB for flare
+![](http://pan.baidu.com/s/1i59fSbz)
