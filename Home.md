@@ -1,4 +1,5 @@
 Welcome to the flare wiki!
 3D PCB for flare
 
-![](http://pan.baidu.com/s/1i59fSbz#list/path=%2F)
+![](http://i67.tinypic.com/122jngl.jpg)
+![](http://i66.tinypic.com/t9gnif.jpg)
