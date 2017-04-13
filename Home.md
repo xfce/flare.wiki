@@ -1,12 +1,5 @@
 Welcome to the flare wiki!
 
-3D PCB for flare
+# dRonin树莓派飞控中文化学习交流
 
-![](http://i67.tinypic.com/122jngl.jpg)
-![](http://i66.tinypic.com/t9gnif.jpg)
-
-
-Test the flare
-![](http://i63.tinypic.com/m7xoci.jpg)
-![](http://i65.tinypic.com/9q8nyc.jpg)
-
+[3D PCB及实物](https://github.com/xfce/flare/wiki/3D-PCB%E5%8F%8A%E5%AE%9E%E7%89%A9%E5%9B%BE%E7%89%87)
